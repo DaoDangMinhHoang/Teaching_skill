@@ -1,13 +1,13 @@
 {
   "name": "teaching-skill",
   "displayName": "Teach: AI Lecturer and Tutor",
-  "description": "Agent skill (/teach) for 1-on-1 tutoring with Socratic questioning, Feynman analogies, tiered quizzes, and HTML lessons.",
+  "description": "Agent skill (/teach) for 1-on-1 tutoring with Socratic questioning, Feynman analogies, 3-tier quizzes, and interactive HTML lessons.",
   "version": "1.0.0",
   "author": "DaoDangMinhHoang",
   "repository": "https://github.com/DaoDangMinhHoang/Teaching_skill",
   "suggestedPrompts": [
-    "/teach Quy hoạch động từ cơ bản đến làm được bài phỏng vấn",
-    "/teach Docker cho người mới bắt đầu qua ví dụ thực tế",
-    "/teach Ôn thi Xác suất thống kê trong 7 ngày"
+    "/teach dynamic programming for coding interviews",
+    "/teach Docker fundamentals through practical examples",
+    "/teach Bayesian probability from scratch"
   ]
 }
