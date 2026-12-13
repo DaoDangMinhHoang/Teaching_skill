@@ -1,8 +1,21 @@
 # Teaching skill (`/teach`)
 
-`/teach` turns coding agents (Antigravity, Claude Code, Cursor, Codex) into a 1-on-1 lecturer and Socratic tutor. It checks what you already know, maps a curriculum from missing prerequisites (`0.x`) to core subskills (`1.x`), teaches one concept per turn with everyday analogies and worked examples, and stops after a single check question so you actively reason through the material.
+`/teach` gives AI agents (Antigravity, Claude Code, Cursor, Codex) a structured university-lecturer workflow for any subject: mathematics, natural sciences, programming, engineering, economics, humanities, or languages.
 
-It adapts ideas from six open-source teaching skills and tutor prompts: `teach` (Matt Pocock), `socratic-tutor` (Jane Street), `coding-tutor` (Every), `Mr. Ranedeer v2.7`, `Elite Course Mastery Tutor`, and `Adaptive AI Tutor`. The tutor responds automatically in whatever language you write to it.
+By default, it delivers a complete, coherent lesson right away: clear learning outcomes, intuition built from small concrete examples before formal definitions or theorems, minimal counterexamples exposing common pitfalls, spoiler-hidden self-checks, step-by-step guided practice with independent answer verification, and boundary-case exploration. It teaches automatically in whatever language you write to it while preserving standard technical terms, notation, and identifiers where helpful.
+
+When you prefer interactive questioning or targeted practice over a full lecture, you can switch at any time into Socratic tutoring, 3-tier problem sets, multiple-choice quizzes, exam review plans, or standalone interactive HTML lessons.
+
+## Default lesson flow
+
+1. Learning outcomes and prerequisite bridge: what you will be able to explain or solve, reconnecting only the prerequisites needed right now.
+2. Theory through small concrete examples: question or motivation, small traceable example, step-by-step reasoning, formal theorem/formula/rule, and comparison tables for easily confused methods.
+3. Common pitfalls: a realistic mistake on a minimal case (a violated assumption, sign/domain error, false analogy, or logic bug), why it fails, and the verified fix.
+4. Self-check: short predict, method-selection, or spot-the-error prompts with collapsible answers (`<details>`) so you think before revealing the solution.
+5. Guided practice: a complete worked problem, proof, analysis, or build explaining why each step is chosen and verifying the result (for example, differentiating an antiderivative, checking units, or testing inputs).
+6. Boundary cases and transfer variant: behavior at limiting or edge cases, plus a small variation to try on your own.
+
+The skill adapts naturally across disciplines (calculus and quantitative sciences, programming and codebase walkthroughs, conceptual subjects, and attached PDF textbooks or lecture slides with section and page citations).
 
 ## Installation
 
@@ -31,24 +44,25 @@ Start a new conversation after installing so `/teach` appears in the slash comma
 
 ## Usage
 
-Run `/teach` with any subject or goal:
+Run `/teach` with any subject, chapter, problem topic, or repository question:
 
 ```text
-/teach dynamic programming for coding interviews
-/teach React useEffect using files in this repository
-/teach linear algebra eigenvalues from intuition to proofs
+/teach integration by parts in calculus and when to choose it over substitution
+/teach eigenvalues and eigenvectors from geometric intuition to computation
+/teach Chapter 4 from the attached PDF with worked exercises
+/teach how authentication middleware works in this repository
 ```
 
-Switch teaching styles or steer the lesson at any point with short plain keywords:
+Steer or switch modes at any point with plain keywords:
 
-- `eli10` or `easier`: switch to plain everyday metaphors without heavy jargon.
-- `theory` or `harder`: derive from first principles with formal definitions, equations, and diagrams.
-- `socratic`: learn strictly through one probing question at a time.
-- `code` or `example`: walk through real-world scenarios or anchor examples to files in your open codebase.
-- `test` or `quiz`: take a 3-tier assessment (`3/10`, `6/10`, `9/10` one question at a time) or anti-guessing multiple-choice questions.
-- `html`: generate a self-contained Tufte-style HTML lesson and printable cheat sheet (`./lessons/`, `./reference/`).
-- `exam` or `course`: track a full syllabus with a mistake log and Fibonacci spaced repetition intervals.
-- `map` (show ASCII `0-5` skill progress), `roadmap`, `next`, `tell me` (skip questioning and explain directly), `save` / `resume`.
+- `eli10` or `easier`: plain everyday examples and short sentences.
+- `theory` or `harder`: axioms, first principles, formal derivations/proofs, and edge cases.
+- `socratic`: one probing question per turn instead of a continuous lecture.
+- `example` or `code`: one realistic end-to-end walkthrough varying one condition at a time.
+- `test` or `quiz`: 3-tier escalating problems (`3/10`, `6/10`, `9/10` one at a time) or equal-length multiple-choice questions.
+- `html`: self-contained interactive HTML lesson (such as a visual graph explorer or quiz) or print-friendly cheat sheet.
+- `exam` or `course`: syllabus triage, mistake classification (`conceptual`, `procedural`, `execution`), and spaced review intervals.
+- `roadmap` (`0.x` prerequisites and `1.x` core units), `map` / `progress`, `next`, `tell me`, `save` / `resume`.
 
 ## Repository layout
 
@@ -58,9 +72,5 @@ Teaching_skill/
 ├── README.md
 └── skills/
     └── teach/
-        ├── SKILL.md
-        └── references/
-            ├── course-and-exam-mastery.md
-            ├── interactive-html-and-code.md
-            └── modes-and-testing.md
+        └── SKILL.md
 ```
