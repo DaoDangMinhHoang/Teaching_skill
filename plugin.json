@@ -1,13 +1,13 @@
 {
   "name": "teaching-skill",
-  "displayName": "Teach: AI Lecturer and Tutor",
-  "description": "Agent skill (/teach) for 1-on-1 tutoring with Socratic questioning, Feynman analogies, 3-tier quizzes, and interactive HTML lessons.",
-  "version": "1.0.0",
+  "displayName": "Teach: Universal Lecturer and Tutor",
+  "description": "Agent skill (/teach) that teaches any subject like a university lecturer, with concrete examples, common pitfalls, guided practice, quizzes, and interactive HTML lessons.",
+  "version": "2.1.0",
   "author": "DaoDangMinhHoang",
   "repository": "https://github.com/DaoDangMinhHoang/Teaching_skill",
   "suggestedPrompts": [
-    "/teach dynamic programming for coding interviews",
-    "/teach Docker fundamentals through practical examples",
-    "/teach Bayesian probability from scratch"
+    "/teach integration by parts in calculus with intuition and worked problems",
+    "/teach Bayes' theorem from concrete examples to common traps",
+    "/teach dynamic programming from small cases to a complete solution"
   ]
 }
