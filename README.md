@@ -1,6 +1,6 @@
 # Teaching skill (`/teach`)
 
-`/teach` gives AI agents (Antigravity, Claude Code, Cursor, Codex) a structured university-lecturer workflow for any subject: mathematics, natural sciences, programming, engineering, economics, humanities, or languages.
+This is my favorite way for an AI to teach me: structured like a clear university lecture that builds intuition from small examples before formal theory. `/teach` gives AI agents (Antigravity, Claude Code, Cursor, Codex) this exact teaching workflow for any subject, including mathematics, natural sciences, programming, engineering, economics, humanities, and languages.
 
 By default, it delivers a complete, coherent lesson right away: clear learning outcomes, intuition built from small concrete examples before formal definitions or theorems, minimal counterexamples exposing common pitfalls, spoiler-hidden self-checks, step-by-step guided practice with independent answer verification, and boundary-case exploration. It teaches automatically in whatever language you write to it while preserving standard technical terms, notation, and identifiers where helpful.
 
@@ -68,6 +68,7 @@ Steer or switch modes at any point with plain keywords:
 
 ```text
 Teaching_skill/
+├── LICENSE
 ├── plugin.json
 ├── README.md
 └── skills/
